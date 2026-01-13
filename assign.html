@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Sensor App | Level 2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Word Sensor App</h1>
+    <div class="inputContainer">
+        <input type="text" id="getText" placeholder="Type in your words...">
+        <button onclick="displayText()">Click Here</button>
+    </div>
+
+    <p id="newText"></p>
+
+</body>
+</html>
+<script>
+    let getText = document.getElementById('getText');
+    let newText = document.getElementById('newText');
+
+    function displayText() {
+        originalText = getText.value.toLowerCase();
+        filterWord = originalText.replaceAll('fuck', '***k')
+        .replaceAll('shit', 's**t')
+        .replaceAll('love', 'l**e')
+        .replaceAll('mumu', 'm*m*');
+        newText.innerHTML = filterWord;
+        
+        // console.log(originalText);
+        // console.log(filterWord)
+    }
+</script>
