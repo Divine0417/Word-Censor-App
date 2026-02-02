@@ -27,7 +27,7 @@
     let newText = document.getElementById('newText');
 
     function displayText() {
-        originalText = getText.value.toLowerCase();
+        originalText = getText.value.toLowerCase().trim();
         filterWord = originalText.replaceAll('fuck', '***k')
         .replaceAll('shit', 's**t')
         .replaceAll('love', 'l**e')
